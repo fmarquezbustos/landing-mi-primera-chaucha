@@ -1,0 +1,589 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/private/var/folders/8l/skcn64vd3ln0g6dd7rxgyj440000gn/T/mi-primera-chaucha-vercel/.npmrc
+5 silly config load:file:/Users/tungamarquezbustos/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm exec vercel@37 login
+8 verbose argv "exec" "--yes" "--cache" "/Users/tungamarquezbustos/Documents/Landing Venta Mi Primera chaucha/.npm-cache" "--" "vercel@37" "login"
+9 verbose logfile logs-max:10 dir:/Users/tungamarquezbustos/Documents/Landing Venta Mi Primera chaucha/.npm-cache/_logs/2026-07-06T20_17_29_756Z-
+10 verbose logfile /Users/tungamarquezbustos/Documents/Landing Venta Mi Primera chaucha/.npm-cache/_logs/2026-07-06T20_17_29_756Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+14 http fetch GET 200 https://registry.npmjs.org/vercel 224ms (cache revalidated)
+15 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+16 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+17 silly idealTree buildDeps
+18 silly fetch manifest vercel@37.14.0
+19 silly packumentCache full:https://registry.npmjs.org/vercel cache-miss
+20 http cache https://registry.npmjs.org/vercel 18ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/vercel set size:7683735 disposed:false
+22 silly placeDep ROOT vercel@37.14.0 REPLACE for:  want: 37.14.0
+23 silly reify moves {}
+24 silly audit bulk request {
+24 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+24 silly audit   '@edge-runtime/format': [ '2.2.1' ],
+24 silly audit   '@edge-runtime/node-utils': [ '2.3.0' ],
+24 silly audit   '@edge-runtime/ponyfill': [ '2.4.2' ],
+24 silly audit   '@edge-runtime/primitives': [ '4.1.0' ],
+24 silly audit   '@edge-runtime/vm': [ '3.2.0' ],
+24 silly audit   '@fastify/busboy': [ '2.1.1' ],
+24 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+24 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+24 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+24 silly audit   '@mapbox/node-pre-gyp': [ '1.0.11' ],
+24 silly audit   chownr: [ '2.0.0', '1.1.4' ],
+24 silly audit   'fs-minipass': [ '2.1.0', '1.2.7' ],
+24 silly audit   minipass: [ '3.3.6', '5.0.0', '2.9.0' ],
+24 silly audit   minizlib: [ '2.1.2', '1.3.3' ],
+24 silly audit   mkdirp: [ '1.0.4', '0.5.6' ],
+24 silly audit   tar: [ '6.2.1', '4.4.18' ],
+24 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+24 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+24 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+24 silly audit   '@rollup/pluginutils': [ '4.2.1' ],
+24 silly audit   '@sinclair/typebox': [ '0.25.24' ],
+24 silly audit   '@tootallnate/once': [ '2.0.0' ],
+24 silly audit   '@ts-morph/common': [ '0.11.1' ],
+24 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+24 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+24 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+24 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+24 silly audit   '@types/json-schema': [ '7.0.15' ],
+24 silly audit   '@types/node': [ '16.18.11' ],
+24 silly audit   '@vercel/build-utils': [ '8.4.12' ],
+24 silly audit   '@vercel/error-utils': [ '2.0.2' ],
+24 silly audit   '@vercel/fun': [ '1.1.0' ],
+24 silly audit   '@vercel/gatsby-plugin-vercel-analytics': [ '1.0.11' ],
+24 silly audit   '@vercel/gatsby-plugin-vercel-builder': [ '2.0.56' ],
+24 silly audit   'fs-extra': [ '11.1.0', '8.1.0' ],
+24 silly audit   jsonfile: [ '6.2.1', '4.0.0' ],
+24 silly audit   universalify: [ '2.0.1', '0.1.2' ],
+24 silly audit   '@vercel/go': [ '3.2.0' ],
+24 silly audit   '@vercel/hydrogen': [ '1.0.9' ],
+24 silly audit   '@vercel/next': [ '4.3.18' ],
+24 silly audit   '@vercel/nft': [ '0.27.3' ],
+24 silly audit   '@vercel/node': [ '3.2.24' ],
+24 silly audit   'async-listen': [ '3.0.0', '1.2.0', '3.0.1' ],
+24 silly audit   'node-fetch': [ '2.6.9', '2.6.7' ],
+24 silly audit   '@vercel/python': [ '4.3.1' ],
+24 silly audit   '@vercel/redwood': [ '2.1.8' ],
+24 silly audit   semver: [ '6.3.1', '7.3.5' ],
+24 silly audit   '@vercel/remix-builder': [ '2.2.13' ],
+24 silly audit   '@vercel/routing-utils': [ '3.1.0' ],
+24 silly audit   'path-to-regexp': [ '6.1.0', '1.9.0', '6.2.1' ],
+24 silly audit   '@vercel/ruby': [ '2.1.0' ],
+24 silly audit   '@vercel/static-build': [ '2.5.34' ],
+24 silly audit   '@vercel/static-config': [ '3.0.0' ],
+24 silly audit   ajv: [ '8.6.3', '6.15.0' ],
+24 silly audit   'json-schema-traverse': [ '1.0.0', '0.4.1' ],
+24 silly audit   abbrev: [ '1.1.1' ],
+24 silly audit   acorn: [ '8.17.0' ],
+24 silly audit   'acorn-import-attributes': [ '1.9.5' ],
+24 silly audit   'acorn-walk': [ '8.3.5' ],
+24 silly audit   'agent-base': [ '6.0.2' ],
+24 silly audit   'ansi-regex': [ '5.0.1' ],
+24 silly audit   'any-promise': [ '1.3.0' ],
+24 silly audit   anymatch: [ '3.1.3' ],
+24 silly audit   aproba: [ '2.1.0' ],
+24 silly audit   'are-we-there-yet': [ '2.0.0' ],
+24 silly audit   arg: [ '4.1.0' ],
+24 silly audit   'async-sema': [ '3.1.1' ],
+24 silly audit   'balanced-match': [ '1.0.2' ],
+24 silly audit   'binary-extensions': [ '2.3.0' ],
+24 silly audit   bindings: [ '1.5.0' ],
+24 silly audit   'brace-expansion': [ '1.1.15' ],
+24 silly audit   braces: [ '3.0.3' ],
+24 silly audit   'buffer-crc32': [ '0.2.13' ],
+24 silly audit   bytes: [ '3.1.0' ],
+24 silly audit   chokidar: [ '3.3.1' ],
+24 silly audit   'cjs-module-lexer': [ '1.2.3' ],
+24 silly audit   'code-block-writer': [ '10.1.1' ],
+24 silly audit   'color-support': [ '1.1.3' ],
+24 silly audit   'concat-map': [ '0.0.1' ],
+24 silly audit   'console-control-strings': [ '1.1.0' ],
+24 silly audit   'content-type': [ '1.0.4' ],
+24 silly audit   'convert-hrtime': [ '3.0.0' ],
+24 silly audit   'create-require': [ '1.1.1' ],
+24 silly audit   'cross-spawn': [ '7.0.6' ],
+24 silly audit   debug: [ '4.1.1' ],
+24 silly audit   delegates: [ '1.0.0' ],
+24 silly audit   depd: [ '1.1.2' ],
+24 silly audit   'detect-libc': [ '2.1.2' ],
+24 silly audit   diff: [ '4.0.4' ],
+24 silly audit   'edge-runtime': [ '2.5.9' ],
+24 silly audit   'emoji-regex': [ '8.0.0' ],
+24 silly audit   'end-of-stream': [ '1.4.5', '1.1.0' ],
+24 silly audit   'es-module-lexer': [ '1.4.1' ],
+24 silly audit   esbuild: [ '0.14.47' ],
+24 silly audit   'esbuild-android-64': [ '0.14.47' ],
+24 silly audit   'esbuild-android-arm64': [ '0.14.47' ],
+24 silly audit   'esbuild-darwin-64': [ '0.14.47' ],
+24 silly audit   'esbuild-darwin-arm64': [ '0.14.47' ],
+24 silly audit   'esbuild-freebsd-64': [ '0.14.47' ],
+24 silly audit   'esbuild-freebsd-arm64': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-32': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-64': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-arm': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-arm64': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-mips64le': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-ppc64le': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-riscv64': [ '0.14.47' ],
+24 silly audit   'esbuild-linux-s390x': [ '0.14.47' ],
+24 silly audit   'esbuild-netbsd-64': [ '0.14.47' ],
+24 silly audit   'esbuild-openbsd-64': [ '0.14.47' ],
+24 silly audit   'esbuild-sunos-64': [ '0.14.47' ],
+24 silly audit   'esbuild-windows-32': [ '0.14.47' ],
+24 silly audit   'esbuild-windows-64': [ '0.14.47' ],
+24 silly audit   'esbuild-windows-arm64': [ '0.14.47' ],
+24 silly audit   'estree-walker': [ '2.0.2' ],
+24 silly audit   etag: [ '1.8.1' ],
+24 silly audit   'events-intercept': [ '2.0.0' ],
+24 silly audit   execa: [ '3.2.0' ],
+24 silly audit   'signal-exit': [ '3.0.7', '4.0.2' ],
+24 silly audit   'fast-deep-equal': [ '3.1.3' ],
+24 silly audit   'fast-glob': [ '3.3.3' ],
+24 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+24 silly audit   fastq: [ '1.20.1' ],
+24 silly audit   'fd-slicer': [ '1.1.0' ],
+24 silly audit   'file-uri-to-path': [ '1.0.0' ],
+24 silly audit   'fill-range': [ '7.1.1' ],
+24 silly audit   'fs.realpath': [ '1.0.0' ],
+24 silly audit   fsevents: [ '2.1.3' ],
+24 silly audit   gauge: [ '3.0.2' ],
+24 silly audit   'generic-pool': [ '3.4.2' ],
+24 silly audit   'get-stream': [ '5.2.0' ],
+24 silly audit   glob: [ '7.2.3' ],
+24 silly audit   'glob-parent': [ '5.1.2' ],
+24 silly audit   'graceful-fs': [ '4.2.11' ],
+24 silly audit   'has-unicode': [ '2.0.1' ],
+24 silly audit   'http-errors': [ '1.4.0', '1.7.3' ],
+24 silly audit   inherits: [ '2.0.1', '2.0.4' ],
+24 silly audit   'https-proxy-agent': [ '5.0.1' ],
+24 silly audit   'human-signals': [ '1.1.1' ],
+24 silly audit   'iconv-lite': [ '0.4.24' ],
+24 silly audit   inflight: [ '1.0.6' ],
+24 silly audit   'is-binary-path': [ '2.1.0' ],
+24 silly audit   'is-extglob': [ '2.1.1' ],
+24 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+24 silly audit   'is-glob': [ '4.0.3' ],
+24 silly audit   'is-number': [ '7.0.0' ],
+24 silly audit   'is-stream': [ '2.0.1' ],
+24 silly audit   isarray: [ '0.0.1' ],
+24 silly audit   isexe: [ '2.0.0' ],
+24 silly audit   'json-schema-to-ts': [ '1.6.4' ],
+24 silly audit   'lru-cache': [ '6.0.0' ],
+24 silly audit   'make-dir': [ '3.1.0' ],
+24 silly audit   'make-error': [ '1.3.6' ],
+24 silly audit   'merge-stream': [ '2.0.0' ],
+24 silly audit   merge2: [ '1.4.1' ],
+24 silly audit   micro: [ '9.3.5-canary.3' ],
+24 silly audit   micromatch: [ '4.0.8' ],
+24 silly audit   'mimic-fn': [ '2.1.0' ],
+24 silly audit   minimatch: [ '3.1.5' ],
+24 silly audit   minimist: [ '1.2.8' ],
+24 silly audit   yallist: [ '3.1.1', '4.0.0' ],
+24 silly audit   mri: [ '1.2.0' ],
+24 silly audit   ms: [ '2.1.1' ],
+24 silly audit   'node-gyp-build': [ '4.8.4' ],
+24 silly audit   nopt: [ '5.0.0' ],
+24 silly audit   'normalize-path': [ '3.0.0' ],
+24 silly audit   'npm-run-path': [ '4.0.1' ],
+24 silly audit   npmlog: [ '5.0.1' ],
+24 silly audit   'object-assign': [ '4.1.1' ],
+24 silly audit   once: [ '1.4.0', '1.3.3' ],
+24 silly audit   onetime: [ '5.1.2' ],
+24 silly audit   'os-paths': [ '4.4.0' ],
+24 silly audit   'p-finally': [ '2.0.1' ],
+24 silly audit   'parse-ms': [ '2.1.0' ],
+24 silly audit   'path-browserify': [ '1.0.1' ],
+24 silly audit   'path-is-absolute': [ '1.0.1' ],
+24 silly audit   'path-key': [ '3.1.1' ],
+24 silly audit   'path-match': [ '1.2.4' ],
+24 silly audit   pend: [ '1.2.0' ],
+24 silly audit   picocolors: [ '1.0.0' ],
+24 silly audit   picomatch: [ '2.3.2' ],
+24 silly audit   'pretty-ms': [ '7.0.1' ],
+24 silly audit   promisepipe: [ '3.0.0' ],
+24 silly audit   pump: [ '3.0.4' ],
+24 silly audit   punycode: [ '2.3.1' ],
+24 silly audit   'queue-microtask': [ '1.2.3' ],
+24 silly audit   'raw-body': [ '2.4.1' ],
+24 silly audit   'readable-stream': [ '3.6.2' ],
+24 silly audit   readdirp: [ '3.3.0' ],
+24 silly audit   'require-from-string': [ '2.0.2' ],
+24 silly audit   'resolve-from': [ '5.0.0' ],
+24 silly audit   reusify: [ '1.1.0' ],
+24 silly audit   rimraf: [ '3.0.2' ],
+24 silly audit   'run-parallel': [ '1.2.0' ],
+24 silly audit   'safe-buffer': [ '5.2.1' ],
+24 silly audit   'safer-buffer': [ '2.1.2' ],
+24 silly audit   'set-blocking': [ '2.0.0' ],
+24 silly audit   setprototypeof: [ '1.1.1' ],
+24 silly audit   'shebang-command': [ '2.0.0' ],
+24 silly audit   'shebang-regex': [ '3.0.0' ],
+24 silly audit   'stat-mode': [ '0.3.0' ],
+24 silly audit   statuses: [ '1.5.0' ],
+24 silly audit   'stream-to-array': [ '2.3.0' ],
+24 silly audit   'stream-to-promise': [ '2.2.0' ],
+24 silly audit   string_decoder: [ '1.3.0' ],
+24 silly audit   'string-width': [ '4.2.3' ],
+24 silly audit   'strip-ansi': [ '6.0.1' ],
+24 silly audit   'strip-final-newline': [ '2.0.0' ],
+24 silly audit   'time-span': [ '4.0.0' ],
+24 silly audit   'to-regex-range': [ '5.0.1' ],
+24 silly audit   toidentifier: [ '1.0.0' ],
+24 silly audit   tr46: [ '0.0.3' ],
+24 silly audit   'tree-kill': [ '1.2.2' ],
+24 silly audit   'ts-morph': [ '12.0.0' ],
+24 silly audit   'ts-node': [ '10.9.1' ],
+24 silly audit   'ts-toolbelt': [ '6.15.5' ],
+24 silly audit   typescript: [ '4.9.5' ],
+24 silly audit   'uid-promise': [ '1.0.0' ],
+24 silly audit   undici: [ '5.28.4' ],
+24 silly audit   unpipe: [ '1.0.0' ],
+24 silly audit   'uri-js': [ '4.4.1' ],
+24 silly audit   'util-deprecate': [ '1.0.2' ],
+24 silly audit   uuid: [ '3.3.2' ],
+24 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+24 silly audit   'web-vitals': [ '0.2.4' ],
+24 silly audit   'webidl-conversions': [ '3.0.1' ],
+24 silly audit   'whatwg-url': [ '5.0.0' ],
+24 silly audit   which: [ '2.0.2' ],
+24 silly audit   'wide-align': [ '1.1.5' ],
+24 silly audit   wrappy: [ '1.0.2' ],
+24 silly audit   'xdg-app-paths': [ '5.1.0' ],
+24 silly audit   'xdg-portable': [ '7.3.0' ],
+24 silly audit   yauzl: [ '2.10.0' ],
+24 silly audit   'yauzl-clone': [ '1.0.4' ],
+24 silly audit   'yauzl-promise': [ '2.1.3' ],
+24 silly audit   yn: [ '3.1.1' ],
+24 silly audit   vercel: [ '37.14.0' ]
+24 silly audit }
+25 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.1.3.tgz 0ms (cache hit)
+26 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 236ms
+27 silly audit report {
+27 silly audit report   tar: [
+27 silly audit report     {
+27 silly audit report       id: 1112659,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-34x7-hfp2-rc4v',
+27 silly audit report       title: 'node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<7.5.7',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1113300,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-8qq5-rm4j-mr97',
+27 silly audit report       title: 'node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<=7.5.2',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1113375,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-83g3-92jg-28cx',
+27 silly audit report       title: 'Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<7.5.8',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114200,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-qffp-2rhf-9h96',
+27 silly audit report       title: 'tar has Hardlink Path Traversal via Drive-Relative Linkpath',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<=7.5.9',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114302,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-9ppj-qmqm-q256',
+27 silly audit report       title: 'node-tar Symlink Path Traversal via Drive-Relative Linkpath',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<=7.5.10',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1120782,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-vmf3-w455-68vh',
+27 silly audit report       title: 'node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<=7.5.15',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114680,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-r6q2-hw4h-h46w',
+27 silly audit report       title: 'Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<=7.5.3',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1097493,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-f5x3-32g6-xq36',
+27 silly audit report       title: 'Denial of service while parsing a tar file due to lack of folders count validation',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<6.2.1',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   '@tootallnate/once': [
+27 silly audit report     {
+27 silly audit report       id: 1119438,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-vpq2-c234-7xj6',
+27 silly audit report       title: '@tootallnate/once vulnerable to Incorrect Control Flow Scoping',
+27 silly audit report       severity: 'low',
+27 silly audit report       vulnerable_versions: '<2.0.1',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   semver: [
+27 silly audit report     {
+27 silly audit report       id: 1112921,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-c2qf-rxjj-qqgw',
+27 silly audit report       title: 'semver vulnerable to Regular Expression Denial of Service',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '>=7.0.0 <7.5.2',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   'path-to-regexp': [
+27 silly audit report     {
+27 silly audit report       id: 1101846,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-9wv6-86v2-598j',
+27 silly audit report       title: 'path-to-regexp outputs backtracking regular expressions',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '>=4.0.0 <6.3.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   ajv: [
+27 silly audit report     {
+27 silly audit report       id: 1113715,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-2g4f-4pwh-qvx6',
+27 silly audit report       title: 'ajv has ReDoS when using `$data` option',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '>=7.0.0-alpha.0 <8.18.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   debug: [
+27 silly audit report     {
+27 silly audit report       id: 1096792,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-gxpj-cx7g-858c',
+27 silly audit report       title: 'Regular Expression Denial of Service in debug',
+27 silly audit report       severity: 'low',
+27 silly audit report       vulnerable_versions: '>=4.0.0 <4.3.1',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   esbuild: [
+27 silly audit report     {
+27 silly audit report       id: 1102341,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+27 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<=0.24.2',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   undici: [
+27 silly audit report     {
+27 silly audit report       id: 1101610,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-c76h-2ccp-4975',
+27 silly audit report       title: 'Use of Insufficiently Random Values in undici',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '>=4.5.0 <5.28.5',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1112496,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-g9mf-h72j-4rw9',
+27 silly audit report       title: 'Undici has an unbounded decompression chain in HTTP responses on Node.js Fetch API via Content-Encoding leads to resource exhaustion',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<6.23.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1113069,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-cxrh-j4jr-qwg3',
+27 silly audit report       title: 'undici Denial of Service attack via bad certificate data',
+27 silly audit report       severity: 'low',
+27 silly audit report       vulnerable_versions: '<5.29.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114594,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-2mjp-6q6p-2qxm',
+27 silly audit report       title: 'Undici has an HTTP Request/Response Smuggling issue',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<6.24.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114638,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-vrm6-8vpv-qv8q',
+27 silly audit report       title: 'Undici has Unbounded Memory Consumption in WebSocket permessage-deflate Decompression',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<6.24.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114640,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-v9p9-hfj2-hcw8',
+27 silly audit report       title: 'Undici has Unhandled Exception in WebSocket Client Due to Invalid server_max_window_bits Validation',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<6.24.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1114642,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-4992-7rv2-5pvq',
+27 silly audit report       title: 'Undici has CRLF Injection in undici via `upgrade` option',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<6.24.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1121242,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-p88m-4jfj-68fv',
+27 silly audit report       title: 'undici vulnerable to HTTP header injection via Set-Cookie percent-decoding',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<6.27.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1121245,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-vxpw-j846-p89q',
+27 silly audit report       title: 'undici WebSocket client vulnerable to denial of service via fragment count bypass',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<6.27.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1121250,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-35p6-xmwp-9g52',
+27 silly audit report       title: 'undici vulnerable to HTTP response queue poisoning via keep-alive socket reuse',
+27 silly audit report       severity: 'low',
+27 silly audit report       vulnerable_versions: '<6.27.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1121255,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-g8m3-5g58-fq7m',
+27 silly audit report       title: 'undici vulnerable to Set-Cookie SameSite attribute downgrade via permissive substring matching',
+27 silly audit report       severity: 'low',
+27 silly audit report       vulnerable_versions: '<6.27.0',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ],
+27 silly audit report   uuid: [
+27 silly audit report     {
+27 silly audit report       id: 1119441,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-w5hq-g745-h8pq',
+27 silly audit report       title: 'uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<11.1.1',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ]
+27 silly audit report }
+28 silly packumentCache corgi:https://registry.npmjs.org/tar cache-miss
+29 silly packumentCache corgi:https://registry.npmjs.org/@tootallnate%2fonce cache-miss
+30 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+31 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp cache-miss
+32 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+33 silly packumentCache corgi:https://registry.npmjs.org/debug cache-miss
+34 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+35 silly packumentCache corgi:https://registry.npmjs.org/undici cache-miss
+36 silly packumentCache corgi:https://registry.npmjs.org/uuid cache-miss
+37 http cache https://registry.npmjs.org/semver 18ms (cache hit)
+38 silly packumentCache corgi:https://registry.npmjs.org/semver set size:101435 disposed:false
+39 http cache https://registry.npmjs.org/tar 21ms (cache hit)
+40 silly packumentCache corgi:https://registry.npmjs.org/tar set size:204996 disposed:false
+41 http cache https://registry.npmjs.org/@tootallnate%2fonce 25ms (cache hit)
+42 silly packumentCache corgi:https://registry.npmjs.org/@tootallnate%2fonce set size:11748 disposed:false
+43 http cache https://registry.npmjs.org/ajv 26ms (cache hit)
+44 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:467559 disposed:false
+45 http cache https://registry.npmjs.org/esbuild 33ms (cache hit)
+46 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:887361 disposed:false
+47 http cache https://registry.npmjs.org/debug 38ms (cache hit)
+48 silly packumentCache corgi:https://registry.npmjs.org/debug set size:75577 disposed:false
+49 http cache https://registry.npmjs.org/uuid 41ms (cache hit)
+50 silly packumentCache corgi:https://registry.npmjs.org/uuid set size:82973 disposed:false
+51 http cache https://registry.npmjs.org/path-to-regexp 43ms (cache hit)
+52 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp set size:66575 disposed:false
+53 http cache https://registry.npmjs.org/undici 43ms (cache hit)
+54 silly packumentCache corgi:https://registry.npmjs.org/undici set size:448766 disposed:false
+55 silly packumentCache corgi:https://registry.npmjs.org/@mapbox%2fnode-pre-gyp cache-miss
+56 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2ffun cache-miss
+57 http cache https://registry.npmjs.org/@mapbox%2fnode-pre-gyp 8ms (cache hit)
+58 silly packumentCache corgi:https://registry.npmjs.org/@mapbox%2fnode-pre-gyp set size:47144 disposed:false
+59 http cache https://registry.npmjs.org/@vercel%2ffun 10ms (cache hit)
+60 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2ffun set size:23528 disposed:false
+61 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2frouting-utils cache-miss
+62 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fnode cache-miss
+63 http cache https://registry.npmjs.org/@vercel%2fnode 7ms (cache hit)
+64 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fnode set size:873622 disposed:false
+65 http cache https://registry.npmjs.org/@vercel%2frouting-utils 17ms (cache hit)
+66 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2frouting-utils set size:155900 disposed:false
+67 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fstatic-config cache-miss
+68 http cache https://registry.npmjs.org/@vercel%2fstatic-config 4ms (cache hit)
+69 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fstatic-config set size:47403 disposed:false
+70 silly packumentCache corgi:https://registry.npmjs.org/agent-base cache-miss
+71 silly packumentCache corgi:https://registry.npmjs.org/https-proxy-agent cache-miss
+72 http cache https://registry.npmjs.org/https-proxy-agent 4ms (cache hit)
+73 silly packumentCache corgi:https://registry.npmjs.org/https-proxy-agent set size:37602 disposed:false
+74 http cache https://registry.npmjs.org/agent-base 6ms (cache hit)
+75 silly packumentCache corgi:https://registry.npmjs.org/agent-base set size:33137 disposed:false
+76 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fgatsby-plugin-vercel-builder cache-miss
+77 http cache https://registry.npmjs.org/@vercel%2fgatsby-plugin-vercel-builder 6ms (cache hit)
+78 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fgatsby-plugin-vercel-builder set size:290762 disposed:false
+79 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fnft cache-miss
+80 http cache https://registry.npmjs.org/@vercel%2fnft 4ms (cache hit)
+81 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fnft set size:305015 disposed:false
+82 silly packumentCache corgi:https://registry.npmjs.org/vercel cache-miss
+83 http cache https://registry.npmjs.org/vercel 10ms (cache hit)
+84 silly packumentCache corgi:https://registry.npmjs.org/vercel set size:4419336 disposed:false
+85 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fredwood cache-miss
+86 http cache https://registry.npmjs.org/@vercel%2fredwood 5ms (cache hit)
+87 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fredwood set size:267513 disposed:false
+88 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fhydrogen cache-miss
+89 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fremix-builder cache-miss
+90 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fstatic-build cache-miss
+91 http cache https://registry.npmjs.org/@vercel%2fremix-builder 7ms (cache hit)
+92 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fremix-builder set size:145122 disposed:false
+93 http cache https://registry.npmjs.org/@vercel%2fhydrogen 9ms (cache hit)
+94 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fhydrogen set size:125496 disposed:false
+95 http cache https://registry.npmjs.org/@vercel%2fstatic-build 10ms (cache hit)
+96 silly packumentCache corgi:https://registry.npmjs.org/@vercel%2fstatic-build set size:658763 disposed:false

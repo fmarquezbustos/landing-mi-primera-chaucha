@@ -1,0 +1,56 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#FFF6EA"/>
+  <path d="M0 0H1920V1080H0V0Z" fill="url(#warm)"/>
+
+  <path d="M799 0C752 72 856 66 802 143C755 211 671 184 672 282" stroke="#A58BE7" stroke-width="3" stroke-dasharray="13 12" stroke-linecap="round" opacity="0.55"/>
+  <path d="M135 750C219 691 347 747 271 834C212 902 116 887 105 1030" stroke="#A58BE7" stroke-width="3" stroke-dasharray="13 12" stroke-linecap="round" opacity="0.5"/>
+  <path d="M760 1000C849 920 907 1079 1002 994C1060 943 1132 1019 1194 956" stroke="#F59A70" stroke-width="2.5" stroke-dasharray="12 12" stroke-linecap="round" opacity="0.62"/>
+  <path d="M1270 632C1313 550 1436 570 1412 664C1394 737 1305 693 1292 802" stroke="#79BEA3" stroke-width="3" stroke-dasharray="13 12" stroke-linecap="round" opacity="0.58"/>
+
+  <g opacity="0.82">
+    <circle cx="117" cy="104" r="23" fill="#F5A000"/>
+    <circle cx="117" cy="104" r="16" fill="#FFC552"/>
+    <path d="M117 90L121 100L132 101L124 108L126 119L117 113L108 119L110 108L102 101L113 100L117 90Z" fill="#F5A000"/>
+  </g>
+
+  <g opacity="0.82">
+    <circle cx="639" cy="800" r="29" fill="#F5A000"/>
+    <circle cx="639" cy="800" r="20" fill="#FFC552"/>
+    <path d="M639 783L644 795L657 796L647 805L650 818L639 811L628 818L631 805L621 796L634 795L639 783Z" fill="#F5A000"/>
+  </g>
+
+  <g opacity="0.75">
+    <circle cx="1759" cy="302" r="9" fill="#F5A000"/>
+    <circle cx="98" cy="818" r="10" fill="#F5A000"/>
+    <circle cx="597" cy="726" r="8" fill="#79BEA3"/>
+    <circle cx="860" cy="855" r="9" fill="#F26F78"/>
+    <circle cx="1844" cy="799" r="8" fill="#79BEA3"/>
+  </g>
+
+  <g fill="#F26F78" opacity="0.78">
+    <circle cx="691" cy="99" r="16"/>
+    <circle cx="668" cy="121" r="16"/>
+    <circle cx="713" cy="121" r="16"/>
+    <circle cx="691" cy="144" r="16"/>
+    <circle cx="691" cy="121" r="12" fill="#FFD45D"/>
+  </g>
+
+  <g fill="#9B7ADF" opacity="0.72">
+    <circle cx="747" cy="918" r="22"/>
+    <circle cx="715" cy="949" r="22"/>
+    <circle cx="779" cy="949" r="22"/>
+    <circle cx="747" cy="981" r="22"/>
+    <circle cx="747" cy="949" r="15" fill="#FFF4D8"/>
+  </g>
+
+  <path d="M384 887L393 910L417 912L398 927L404 951L384 938L364 951L370 927L351 912L375 910L384 887Z" fill="#F5A000" opacity="0.86"/>
+  <path d="M1757 881L1765 902L1788 904L1770 918L1776 941L1757 929L1738 941L1744 918L1726 904L1749 902L1757 881Z" fill="#F5A000" opacity="0.86"/>
+  <path d="M880 203L889 225L913 227L894 242L900 266L880 253L860 266L866 242L847 227L871 225L880 203Z" fill="#79BEA3" opacity="0.72"/>
+
+  <defs>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 540) rotate(90) scale(640 1020)">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#FFF0DB"/>
+    </radialGradient>
+  </defs>
+</svg>
