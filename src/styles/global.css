@@ -1314,21 +1314,32 @@ p {
 .site-footer {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 1rem;
-  width: min(1120px, calc(100% - 2rem));
-  margin: 0 auto;
-  padding: 2rem 0;
-  color: var(--muted);
+  width: 100%;
+  margin: 0;
+  padding: 2rem max(1rem, calc((100vw - 1120px) / 2));
+  background: #f5a000;
+  color: #ffffff;
 }
 
 .site-footer span {
-  color: var(--ink);
+  color: #ffffff;
   font-weight: 900;
 }
 
 .site-footer nav {
   display: flex;
   gap: 1rem;
+}
+
+.site-footer a {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.site-footer a:hover {
+  opacity: 0.86;
 }
 
 .simple-page,
